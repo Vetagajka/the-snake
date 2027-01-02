@@ -50,7 +50,7 @@ class GameObject:
         self.position = SCREEN_CENTER
         self.body_color = body_color
 
-    def draw_cell(self, position, color=None,):
+    def draw_cell(self, position, color=None):
         """
         Отрисовка одной ячейки.
 
@@ -74,7 +74,7 @@ class GameObject:
         переопределён в дочерних классах.
         """
         raise NotImplementedError(
-            "Метод draw будет реализован в дочернем классе."
+            'Метод draw будет реализован в дочернем классе.'
         )
 
 
